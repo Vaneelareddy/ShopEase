@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ShopEase — thoughtfully selected everyday essentials." />
+  <title>ShopEase — Find your everyday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">Complimentary shipping on orders over ₹1,999 <span>✦</span> Thoughtful finds, delivered to you</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ShopEase home">shop<span>ease.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop" class="active">Shop</a>
+      <a href="#shop" data-nav-category="Electronics">Electronics</a>
+      <a href="#shop" data-nav-category="Lifestyle">Lifestyle</a>
+      <a href="#shop" data-nav-category="Accessories">Accessories</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search-box">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+      </label>
+      <button class="header-link" id="wishlistButton" aria-label="Open wishlist">♡ Wishlist <span class="mini-count" id="wishlistCount">0</span></button>
+      <button class="header-link" id="ordersButton" aria-label="View orders">My Orders</button>
+      <button class="icon-button" id="cartButton" aria-label="Open shopping cart">♧<span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="deals-hero" id="deals">
+      <div class="deals-topline"><span>SHOP EASE EXCLUSIVE OFFERS</span><span class="deals-live"><i></i> DEALS ARE LIVE</span></div>
+      <div class="deals-main">
+        <div class="deals-intro">
+          <p class="deal-kicker">BIG SAVINGS. BETTER FINDS.</p>
+          <h1>Deals you'll<br><em>love.</em></h1>
+          <p>Discover special prices on everyday favourites. Find your next favourite before the offer ends.</p>
+          <a href="#shop" class="deals-cta">Explore all deals <span>→</span></a>
+          <small class="deals-disclaimer">Special offers shown for this student project demo.</small>
+        </div>
+        <div class="deals-cards">
+          <a class="deal-card deal-card-one" href="#shop"><span class="deal-card-label">EVERYDAY FAVOURITES</span><strong>25<small>% OFF</small></strong><span class="deal-card-bottom">Shop selected picks <b>↗</b></span></a>
+          <a class="deal-card deal-card-two" href="#shop"><span class="deal-card-label">FIRST ORDER SPECIAL</span><strong>10<small>% OFF</small></strong><span class="deal-card-bottom">Use code WELCOME10 <b>↗</b></span></a>
+          <a class="deal-card deal-card-three" href="#shop"><span class="deal-card-label">EXTRA SAVINGS</span><strong>15<small>% OFF</small></strong><span class="deal-card-bottom">Use code SHOP15 <b>↗</b></span></a>
+        </div>
+      </div>
+      <div class="deals-footer"><span>✦ CURATED OFFERS FOR YOU</span><span>SCROLL TO DISCOVER MORE ↓</span></div>
+    </section>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY EDIT · 2026</p>
+        <h1>Find your<br><em>everyday.</em></h1>
+        <p class="hero-description">Good design. Useful details. Things that make everyday living feel a little more considered.</p>
+        <a class="primary-button" href="#shop">Explore the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> Carefully picked. Made for living.</div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/hero-interior.svg" alt="Illustration of a calm, modern living room">
+        <div class="image-caption"><span>01 / THE NEW COLLECTION</span><span>Objects for better days</span></div>
+      </div>
+      <div class="hero-index">S / E — 001</div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>01</strong><span>Thoughtful selection</span></div>
+      <div><strong>02</strong><span>Easy, secure checkout demo</span></div>
+      <div><strong>03</strong><span>Made for everyday use</span></div>
+    </section>
+
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">A LITTLE SOMETHING FOR YOU</p><h2>Shop the collection<span>.</span></h2></div>
+        <p class="section-intro">Useful things, beautiful details.<br>Find a new favourite.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="category-tabs" id="categoryTabs" aria-label="Filter by category">
+          <button class="category-tab selected" data-category="All">All products <span>88</span></button>
+          <button class="category-tab" data-category="Electronics">Electronics <span>13</span></button>
+          <button class="category-tab" data-category="Lifestyle">Lifestyle <span>14</span></button>
+          <button class="category-tab" data-category="Accessories">Accessories <span>14</span></button>
+          <button class="category-tab" data-category="Fashion">Fashion <span>12</span></button>
+          <button class="category-tab" data-category="Home &amp; Kitchen">Home &amp; Kitchen <span>12</span></button>
+          <button class="category-tab" data-category="Beauty">Beauty <span>12</span></button>
+          <button class="category-tab" data-category="Sports &amp; Fitness">Sports &amp; Fitness <span>11</span></button>
+        </div>
+        <label class="sort-control">Sort by
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </label>
+      </div>
+      <div class="results-line"><span id="resultCount">Showing 8 products</span><span>CURATED FOR YOU ↘</span></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState">No products found. Try another search.</div>
+    </section>
+
+    <section class="editorial">
+      <div class="editorial-image">
+        <img src="assets/editorial-interior.svg" alt="Warm neutral modern living space">
+      </div>
+      <div class="editorial-copy">
+        <p class="eyebrow">A MORE CONSIDERED WAY TO SHOP</p>
+        <h2>Less, but<br><em>better.</em></h2>
+        <p>We believe the things you use every day deserve a little more thought. Explore a focused collection of practical pieces with timeless appeal.</p>
+        <a href="#shop" class="text-link">Discover the edit <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#">shop<span>ease.</span></a>
+    <p>Thoughtful finds for everyday living.</p>
+    <span>© 2026 ShopEase · Student project demo</span>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart <span id="drawerItemCount">(0)</span></h2></div><button class="close-button" id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><div class="empty-bag">♧</div><h3>Your cart is waiting.</h3><p>Looks like you haven't added anything yet.</p><button class="primary-button" id="continueShopping">Explore products <span>↗</span></button></div>
+    <div class="cart-summary" id="cartSummary">
+      <div class="summary-row"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+      <div class="summary-row muted"><span>Shipping</span><span>Free demo shipping</span></div>
+      <div class="coupon-entry"><input id="couponInput" type="text" placeholder="Enter coupon code" aria-label="Coupon code"><button id="applyCoupon">Apply</button></div>
+      <p id="couponMessage" class="coupon-message">Try WELCOME10 or SHOP15</p>
+      <div class="summary-row discount-row hidden" id="discountRow"><span>Discount</span><strong id="discountAmount">−₹0</strong></div>
+      <div class="summary-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
+      <button class="checkout-button" id="checkoutButton">Continue to checkout <span>→</span></button>
+      <p class="checkout-note">Demo checkout · No payment will be collected</p>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="close-button modal-close" id="closeModal" aria-label="Close checkout">×</button>
+      <p class="eyebrow">ONE LAST STEP</p><h2 id="checkoutTitle">Almost yours.</h2>
+      <p class="modal-copy">This is a demonstration checkout. Enter a name to create a sample order confirmation.</p>
+      <form id="checkoutForm" class="checkout-form">
+        <div class="form-grid">
+          <div class="form-field full"><label for="customerName">Full name</label><input id="customerName" type="text" placeholder="Enter your full name" autocomplete="name" required></div>
+          <div class="form-field"><label for="customerEmail">Email address</label><input id="customerEmail" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+          <div class="form-field"><label for="customerPhone">Mobile number</label><input id="customerPhone" type="tel" placeholder="10-digit mobile number" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel" required></div>
+          <div class="form-field full"><label for="customerAddress">House / Flat, Street</label><input id="customerAddress" type="text" placeholder="House number, building, street" autocomplete="street-address" required></div>
+          <div class="form-field"><label for="customerArea">Area / Locality</label><input id="customerArea" type="text" placeholder="Area or locality" required></div>
+          <div class="form-field"><label for="customerPincode">PIN code</label><input id="customerPincode" type="text" placeholder="6-digit PIN code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="postal-code" required></div>
+          <div class="form-field"><label for="customerCity">City</label><input id="customerCity" type="text" placeholder="City" autocomplete="address-level2" required></div>
+          <div class="form-field"><label for="customerState">State</label><input id="customerState" type="text" placeholder="State" autocomplete="address-level1" required></div>
+        </div>
+        <p class="address-note">Delivery address is collected for this demo order only.</p>
+        <button class="checkout-button" type="submit">Place demo order <span>→</span></button>
+      </form>
+      <div class="order-success hidden" id="orderSuccess"><div class="success-mark">✓</div><h3>Order placed!</h3><p id="successMessage">Your demo order has been created.</p><button class="primary-button" id="finishOrder">Continue shopping <span>↗</span></button></div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="productModalBackdrop">
+    <div class="product-modal" role="dialog" aria-modal="true" aria-labelledby="productModalName">
+      <button class="close-button modal-close" id="closeProductModal" aria-label="Close product details">×</button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="ordersBackdrop">
+    <div class="checkout-modal orders-modal" role="dialog" aria-modal="true" aria-labelledby="ordersTitle">
+      <button class="close-button modal-close" id="closeOrders" aria-label="Close orders">×</button>
+      <p class="eyebrow">YOUR SHOPPING ACTIVITY</p><h2 id="ordersTitle">My orders</h2>
+      <div id="ordersList" class="orders-list"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="wishlistBackdrop">
+    <div class="checkout-modal wishlist-modal" role="dialog" aria-modal="true" aria-labelledby="wishlistTitle">
+      <button class="close-button modal-close" id="closeWishlist" aria-label="Close wishlist">×</button>
+      <p class="eyebrow">SAVED FOR LATER</p><h2 id="wishlistTitle">My wishlist</h2>
+      <div id="wishlistItems" class="wishlist-items"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
